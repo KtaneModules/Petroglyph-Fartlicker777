@@ -11,13 +11,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 615501dbe4f3fe94fbf4b564abb10237, type: 3}
   m_Name: ModConfig
   m_EditorClassIdentifier: 
-  id: template
-  title: Template
-  author: 
-  description: "[INSERT FLAVOR TEXT HERE]\n\n[INSERT SOLVING DESCRIPTION HERE]\n\n[INSERT
-    POTENTIAL CREDITS HERE]\n\nThe manual can be found in the manuals folder of the
-    game or at ktane.timwi.de.\n\r\nContact Fartlicker777#9169 on Discord if there
-    are any bugs."
+  id: Petroglyph
+  title: Petroglyph
+  author: Me
+  description: "Heed the warning of the walls.\r\n\nFind the grid containing the glyphs
+    shown on the module, and press the intersection of the faulty row and column.\n\nThanks
+    to Quinn Wuest for helping with the modeling.\n\nThe manual can be found in the
+    manuals folder of the game or at ktane.timwi.de.\n\r\nContact Fartlicker777#9169
+    on Discord if there are any bugs."
   version: 
   outputFolder: build
   previewImage: {fileID: 0}
